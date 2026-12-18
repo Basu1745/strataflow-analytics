@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: strataflow-api
+    runtime: docker
+    rootDir: backend
+    dockerfilePath: ./Dockerfile
+    plan: free
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DATABASE_URL
+        sync: false
+      - key: OWNER_EMAIL
+        value: owner@strataflow.io
+      - key: OWNER_PASSWORD
+        sync: false
+      - key: CORS_ORIGINS
+        value: '["https://strataflow-analytics.vercel.app"]'

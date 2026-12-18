@@ -1,0 +1,185 @@
+order_date,region,segment,product_line,revenue_usd,cost_usd,units_sold,support_tickets
+2026-01-01,North America,Mid-Market,Analytics Cloud,19855.13,6392.46,14,3
+2026-01-03,Europe,SMB,Data Warehouse,15625.0,5975.44,16,3
+2026-01-05,APAC,Enterprise,ML Suite,15838.0,6826.05,19,6
+2026-01-07,LATAM,Mid-Market,Analytics Cloud,17608.67,6170.61,22,3
+2026-01-09,North America,SMB,Data Warehouse,23404.57,6114.17,22,4
+2026-01-11,Europe,Enterprise,ML Suite,19503.55,5340.99,17,3
+2026-01-13,APAC,Mid-Market,Analytics Cloud,19578.21,7017.14,21,5
+2026-01-15,LATAM,SMB,Data Warehouse,17786.88,7076.37,26,4
+2026-01-17,North America,Enterprise,ML Suite,25497.5,6875.16,25,5
+2026-01-19,Europe,Mid-Market,Analytics Cloud,15126.27,7719.73,22,5
+2026-01-21,APAC,SMB,Data Warehouse,16827.37,6217.65,28,4
+2026-01-23,LATAM,Enterprise,ML Suite,15720.22,5686.68,27,2
+2026-01-25,North America,Mid-Market,Analytics Cloud,,5355.12,17,7
+2026-01-27,Europe,SMB,Data Warehouse,15540.24,8328.63,15,2
+2026-01-29,APAC,Enterprise,ML Suite,19608.95,6914.04,14,3
+2026-01-31,LATAM,Mid-Market,Analytics Cloud,16822.26,7796.94,20,7
+2026-02-02,North America,SMB,Data Warehouse,20325.64,6068.75,20,5
+2026-02-04,Europe,Enterprise,ML Suite,13375.94,5599.75,22,2
+2026-02-06,APAC,Mid-Market,Analytics Cloud,21887.98,6344.11,19,2
+2026-02-08,LATAM,SMB,Data Warehouse,15179.46,5109.22,25,4
+2026-02-10,North America,Enterprise,ML Suite,26472.2,6858.28,26,3
+2026-02-12,Europe,Mid-Market,Analytics Cloud,20142.67,6083.44,22,3
+2026-02-14,APAC,SMB,Data Warehouse,16339.31,6728.26,27,3
+2026-02-16,LATAM,Enterprise,ML Suite,19833.41,7143.59,25,7
+2026-02-18,North America,Mid-Market,Analytics Cloud,24227.04,8098.85,15,6
+2026-02-20,Europe,,Data Warehouse,16892.3,8510.27,18,4
+2026-02-22,APAC,Enterprise,ML Suite,12543.06,8063.1,18,4
+2026-02-24,LATAM,Mid-Market,Analytics Cloud,21438.29,8114.47,15,3
+2026-02-26,North America,SMB,Data Warehouse,24541.16,6023.27,17,5
+2026-02-28,Europe,Enterprise,ML Suite,17159.98,5122.7,18,2
+2026-03-02,APAC,Mid-Market,Analytics Cloud,19858.73,7447.03,22,3
+2026-03-04,LATAM,SMB,Data Warehouse,24152.29,6238.75,19,4
+2026-03-06,North America,Enterprise,ML Suite,27549.77,7283.67,22,5
+2026-03-08,Europe,Mid-Market,Analytics Cloud,21562.78,6683.62,27,4
+2026-03-10,APAC,SMB,Data Warehouse,19886.96,7905.93,26,5
+2026-03-12,LATAM,Enterprise,ML Suite,10318.19,7520.84,24,3
+2026-03-14,North America,Mid-Market,Analytics Cloud,26551.82,7312.56,17,2
+2026-03-16,Europe,SMB,Data Warehouse,15486.99,7421.43,19,4
+2026-03-18,APAC,Enterprise,ML Suite,19130.78,7479.17,19,3
+2026-03-20,LATAM,Mid-Market,Analytics Cloud,19395.95,7918.53,15,3
+2026-03-22,North America,SMB,Data Warehouse,26600.04,7284.32,23,3
+2026-03-24,Europe,Enterprise,ML Suite,16602.55,7274.72,21,2
+2026-03-26,APAC,Mid-Market,Analytics Cloud,17580.36,6754.57,22,4
+2026-03-28,LATAM,SMB,Data Warehouse,17870.53,6841.97,23,7
+2026-03-30,North America,Enterprise,ML Suite,25089.08,8598.37,22,2
+2026-04-01,Europe,Mid-Market,Analytics Cloud,,6351.35,21,3
+2026-04-03,APAC,SMB,Data Warehouse,20352.68,9051.34,29,7
+2026-04-05,LATAM,Enterprise,ML Suite,16445.27,7275.78,28,3
+2026-04-07,North America,Mid-Market,Analytics Cloud,25683.11,7184.63,19,3
+2026-04-09,Europe,SMB,Data Warehouse,21340.78,9177.26,20,4
+2026-04-11,APAC,Enterprise,ML Suite,15690.62,5986.63,21,3
+2026-04-13,LATAM,Mid-Market,Analytics Cloud,15050.12,6459.85,18,8
+2026-04-15,North America,SMB,Data Warehouse,25187.61,7304.17,17,4
+2026-04-17,Europe,Enterprise,ML Suite,19856.11,7728.93,20,5
+2026-04-19,APAC,Mid-Market,Analytics Cloud,19971.36,7910.78,18,4
+2026-04-21,LATAM,SMB,Data Warehouse,18420.43,8291.41,23,5
+2026-04-23,North America,Enterprise,ML Suite,27229.16,7635.51,21,6
+2026-04-25,Europe,Mid-Market,Analytics Cloud,16146.78,7102.41,21,5
+2026-04-27,APAC,SMB,Data Warehouse,19938.46,7809.48,26,5
+2026-04-29,LATAM,Enterprise,ML Suite,18529.44,7562.0,28,4
+2026-05-01,North America,Mid-Market,Analytics Cloud,148500.0,6831.37,18,42
+2026-05-03,Europe,SMB,Data Warehouse,19179.39,8090.69,17,3
+2026-05-05,APAC,Enterprise,ML Suite,17637.31,7393.61,17,4
+2026-05-07,LATAM,Mid-Market,Analytics Cloud,19579.45,8024.98,15,3
+2026-05-09,North America,SMB,Data Warehouse,26638.74,7618.27,19,4
+2026-05-11,Europe,Enterprise,ML Suite,18216.6,8925.23,24,3
+2026-05-13,APAC,Mid-Market,Analytics Cloud,22644.05,9336.24,20,3
+2026-05-15,LATAM,SMB,Data Warehouse,18594.86,9484.45,26,3
+2026-05-17,North America,Enterprise,ML Suite,28308.97,8724.89,21,3
+2026-05-19,Europe,Mid-Market,Analytics Cloud,17721.15,7306.93,21,3
+2026-05-21,APAC,SMB,Data Warehouse,20612.01,9425.37,24,5
+2026-05-23,LATAM,Enterprise,ML Suite,22953.16,9079.78,27,3
+2026-05-25,North America,Mid-Market,Analytics Cloud,28032.03,8063.57,19,2
+2026-05-27,Europe,SMB,Data Warehouse,20615.74,8471.99,13,3
+2026-05-29,APAC,Enterprise,ML Suite,16429.19,6731.07,17,5
+2026-05-31,LATAM,Mid-Market,Analytics Cloud,21702.07,7323.17,21,2
+2026-06-02,North America,SMB,Data Warehouse,25996.75,8193.22,16,5
+2026-06-04,Europe,,ML Suite,19688.86,7357.57,20,5
+2026-06-06,APAC,Mid-Market,Analytics Cloud,24340.65,7771.87,21,3
+2026-06-08,LATAM,SMB,Data Warehouse,23031.4,8601.36,19,5
+2026-06-10,North America,Enterprise,ML Suite,27255.87,8604.61,26,4
+2026-06-12,Europe,Mid-Market,Analytics Cloud,28189.12,9401.67,22,2
+2026-06-14,APAC,SMB,Data Warehouse,19748.68,8554.21,24,2
+2026-06-16,LATAM,Enterprise,ML Suite,22086.91,6919.53,25,3
+2026-06-18,North America,Mid-Market,Analytics Cloud,33371.83,8678.11,18,3
+2026-06-20,Europe,SMB,Data Warehouse,22324.64,7815.81,20,3
+2026-06-22,APAC,Enterprise,ML Suite,22246.6,8205.61,17,4
+2026-06-24,LATAM,Mid-Market,Analytics Cloud,18543.02,7849.25,20,5
+2026-06-26,North America,SMB,Data Warehouse,30399.56,7611.69,23,2
+2026-06-28,Europe,Enterprise,ML Suite,25462.33,8579.21,20,4
+2026-06-30,APAC,Mid-Market,Analytics Cloud,24623.74,8562.86,19,6
+2026-07-02,LATAM,SMB,Data Warehouse,19974.05,8945.67,25,5
+2026-07-04,North America,Enterprise,ML Suite,27349.06,8804.65,22,2
+2026-07-06,Europe,Mid-Market,Analytics Cloud,20843.45,7636.98,24,5
+2026-07-08,APAC,SMB,Data Warehouse,23491.85,6060.86,27,4
+2026-07-10,LATAM,Enterprise,ML Suite,27140.35,9139.9,26,5
+2026-07-12,North America,Mid-Market,Analytics Cloud,33023.93,7065.8,14,5
+2026-07-14,Europe,SMB,Data Warehouse,23925.05,8650.99,15,3
+2026-07-16,APAC,Enterprise,ML Suite,,8987.74,16,5
+2026-07-18,LATAM,Mid-Market,Analytics Cloud,23355.04,9102.45,19,3
+2026-07-20,North America,SMB,Data Warehouse,30199.32,10172.42,16,2
+2026-07-22,Europe,Enterprise,ML Suite,24962.5,7262.82,24,5
+2026-07-24,APAC,Mid-Market,Analytics Cloud,23132.88,8693.3,19,3
+2026-07-26,LATAM,SMB,Data Warehouse,20930.6,9507.99,26,9
+2026-07-28,North America,Enterprise,ML Suite,26796.91,8582.01,24,3
+2026-07-30,Europe,Mid-Market,Analytics Cloud,24431.49,8307.21,22,3
+2026-08-01,APAC,SMB,Data Warehouse,23499.58,9244.22,22,2
+2026-08-03,LATAM,Enterprise,ML Suite,29078.91,9010.31,27,4
+2026-08-05,North America,Mid-Market,Analytics Cloud,33934.42,9740.64,19,3
+2026-08-07,Europe,SMB,Data Warehouse,23822.1,9266.63,14,2
+2026-08-09,APAC,Enterprise,ML Suite,23007.99,8917.55,18,6
+2026-08-11,LATAM,Mid-Market,Analytics Cloud,21982.22,9158.69,19,3
+2026-08-13,North America,SMB,Data Warehouse,33713.47,8437.91,22,5
+2026-08-15,Europe,Enterprise,ML Suite,21134.58,9676.38,23,5
+2026-08-17,APAC,Mid-Market,Analytics Cloud,23622.84,9627.27,24,5
+2026-08-19,LATAM,SMB,Data Warehouse,24645.67,9368.17,21,4
+2026-08-21,North America,Enterprise,ML Suite,37207.29,8767.5,25,3
+2026-08-23,Europe,Mid-Market,Analytics Cloud,20992.62,9635.82,24,5
+2026-08-25,APAC,SMB,Data Warehouse,21117.17,8699.2,25,4
+2026-08-27,LATAM,Enterprise,ML Suite,24834.02,8876.86,27,7
+2026-08-29,North America,Mid-Market,Analytics Cloud,34036.2,9050.34,16,8
+2026-08-31,Europe,SMB,Data Warehouse,24702.28,9109.96,15,4
+2026-09-02,APAC,Enterprise,ML Suite,22685.98,9180.33,20,7
+2026-09-04,LATAM,Mid-Market,Analytics Cloud,21477.55,9707.76,18,2
+2026-09-06,North America,SMB,Data Warehouse,30533.22,9535.47,21,7
+2026-09-08,Europe,Enterprise,ML Suite,24797.79,9107.65,20,4
+2026-09-10,APAC,Mid-Market,Analytics Cloud,24715.67,9113.56,23,4
+2026-09-12,LATAM,SMB,Data Warehouse,29260.21,9224.69,23,3
+2026-09-14,North America,Enterprise,ML Suite,33493.53,9289.35,20,3
+2026-09-16,Europe,Mid-Market,Analytics Cloud,29089.54,9830.04,26,9
+2026-09-18,APAC,SMB,Data Warehouse,24810.89,9799.7,24,2
+2026-09-20,LATAM,Enterprise,ML Suite,24088.22,9040.78,27,5
+2026-09-22,North America,Mid-Market,Analytics Cloud,35361.62,11274.67,14,2
+2026-09-24,Europe,SMB,Data Warehouse,27695.9,9232.25,18,3
+2026-09-26,APAC,Enterprise,ML Suite,25675.66,10728.72,21,4
+2026-09-28,LATAM,Mid-Market,Analytics Cloud,162000.0,9025.62,20,38
+2026-09-30,North America,SMB,Data Warehouse,36230.75,9343.49,16,3
+2026-10-02,Europe,Enterprise,ML Suite,27913.47,9915.86,18,5
+2026-10-04,APAC,Mid-Market,Analytics Cloud,27002.13,7361.67,25,8
+2026-10-06,LATAM,SMB,Data Warehouse,24187.4,8820.59,23,3
+2026-10-08,North America,Enterprise,ML Suite,,9273.32,25,3
+2026-10-10,Europe,Mid-Market,Analytics Cloud,25549.02,8987.31,24,3
+2026-10-12,APAC,SMB,Data Warehouse,25168.52,9480.0,25,3
+2026-10-14,LATAM,Enterprise,ML Suite,23814.86,8787.28,29,8
+2026-10-16,North America,Mid-Market,Analytics Cloud,34668.5,9623.65,18,5
+2026-10-18,Europe,SMB,Data Warehouse,24249.4,9639.42,19,3
+2026-10-20,APAC,Enterprise,ML Suite,28118.58,10301.76,18,5
+2026-10-22,LATAM,Mid-Market,Analytics Cloud,25748.32,10154.5,20,2
+2026-10-24,North America,SMB,Data Warehouse,34209.54,10685.18,17,5
+2026-10-26,Europe,Enterprise,ML Suite,24832.56,10494.84,17,5
+2026-10-28,APAC,Mid-Market,Analytics Cloud,22076.0,9313.29,23,4
+2026-10-30,LATAM,SMB,Data Warehouse,21293.8,8793.2,23,5
+2026-11-01,North America,Enterprise,ML Suite,34965.15,9949.27,22,4
+2026-11-03,Europe,Mid-Market,Analytics Cloud,27421.27,9834.92,21,2
+2026-11-05,APAC,SMB,Data Warehouse,24526.8,10250.55,28,3
+2026-11-07,LATAM,Enterprise,ML Suite,25543.83,10249.33,27,2
+2026-11-09,North America,Mid-Market,Analytics Cloud,35982.03,11096.62,14,6
+2026-11-11,Europe,SMB,Data Warehouse,29009.11,9329.07,16,5
+2026-11-13,APAC,Enterprise,ML Suite,25349.96,10097.94,17,8
+2026-11-15,LATAM,Mid-Market,Analytics Cloud,28991.13,10472.05,21,3
+2026-11-17,North America,SMB,Data Warehouse,34008.84,9123.18,18,4
+2026-11-19,Europe,Enterprise,ML Suite,29755.68,9451.94,24,4
+2026-11-21,APAC,Mid-Market,Analytics Cloud,26633.93,11495.9,22,5
+2026-11-23,LATAM,SMB,Data Warehouse,26363.49,11413.99,23,3
+2026-11-25,North America,Enterprise,ML Suite,35046.87,10749.25,20,4
+2026-11-27,Europe,Mid-Market,Analytics Cloud,27876.95,11440.89,24,5
+2026-11-29,APAC,SMB,Data Warehouse,28502.45,10565.67,24,3
+2026-12-01,LATAM,Enterprise,ML Suite,26446.17,11333.2,30,3
+2026-12-03,North America,Mid-Market,Analytics Cloud,38664.88,10700.79,12,3
+2026-12-05,Europe,SMB,Data Warehouse,29515.43,10181.56,16,2
+2026-12-07,APAC,Enterprise,ML Suite,23083.44,11433.54,21,4
+2026-12-09,LATAM,Mid-Market,Analytics Cloud,29281.99,9954.86,16,5
+2026-12-11,North America,SMB,Data Warehouse,36560.87,10498.15,17,4
+2026-12-13,Europe,Enterprise,ML Suite,27258.38,9158.36,19,4
+2026-12-15,APAC,Mid-Market,Analytics Cloud,28515.24,10226.01,18,3
+2026-12-17,LATAM,SMB,Data Warehouse,27741.03,9901.26,24,3
+2026-12-19,North America,Enterprise,ML Suite,38882.49,10563.27,24,5
+2026-12-21,Europe,Mid-Market,Analytics Cloud,25820.01,10532.22,23,3
+2026-12-23,APAC,SMB,Data Warehouse,27448.15,11906.69,27,4
+2026-12-25,LATAM,Enterprise,ML Suite,25080.76,11055.95,28,3
+2026-01-11,Europe,Enterprise,ML Suite,19503.55,5340.99,17,3
+2026-02-08,LATAM,SMB,Data Warehouse,15179.46,5109.22,25,4
+2026-04-15,North America,SMB,Data Warehouse,25187.61,7304.17,17,4
+2026-06-26,North America,SMB,Data Warehouse,30399.56,7611.69,23,2
